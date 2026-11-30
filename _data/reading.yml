@@ -7,6 +7,10 @@ semester: "Fall 2018"
 # Add papers here, newest first.
 # Fields: date, paper, link, presenter
 papers:
+  - date: 2026-12-03
+    paper: "TAI3: Testing Agent Integrity in Interpreting User Intent"
+    link: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f13d67d8b994594a12d53e5d21de2bef-Abstract-Conference.html"
+    presenter: "Xiangzhe (guest)"
   - date: 2026-11-19
     paper: "Decentralized Multi-Agent Systems with Shared Context"
     link: "https://arxiv.org/abs/2606.10662"
