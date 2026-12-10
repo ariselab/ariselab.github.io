@@ -1,6 +1,9 @@
 # Add news items here, newest first.
 # Fields: date, text
 
+- date: 2026-12-10
+  text: "<a href='https://edstem.org/us/courses/106042/discussion/8616370' target='_blank'>Reminder</a>: <a href='/teaching/comsw4995-f26/' target='_blank'>COMS W4995</a> Milestone 3 presentations are tomorrow, 12/11. Attendance is mandatory."
+
 - date: 2026-08-27
   text: "We will be teaching <a href='/teaching/comsw4995-f26/' target='_blank'>Advanced Software Development with AI</a> in Fall 2026!"
 
