@@ -10,7 +10,7 @@
   paper_url: "https://arxiv.org/abs/2611.23427"
   code_url: ""
   award: ""
-  project: ""
+  project: "model-training"
 
 - title: "Do Coding Agents Understand Why Systems Crash—and Why They Don't?"
   authors: "C Huang, H Wang, J Zhang, A Nogikh, F Ivančić, P Maniatis, E Wu, K Kaffes, J Yang, B Ray"
@@ -73,7 +73,7 @@
   paper_url: "https://arxiv.org/abs/2601.21649"
   code_url: ""
   award: ""
-  project: "ai-agents"
+  project: "ai-agents, model-training"
 
 - title: "Your compiler is backdooring your model: Understanding and exploiting compilation inconsistency vulnerabilities in deep learning compilers"
   authors: "S Chen, J Peng, Y He, J Yang, B Ray"
@@ -192,7 +192,7 @@
   paper_url: "https://arxiv.org/abs/2504.15284"
   code_url: ""
   award: ""
-  project: "ai-agents"
+  project: "ai-agents, model-training"
 
 - title: "DyCodeEval: Dynamic Benchmarking of Reasoning Capabilities in Code Large Language Models Under Data Contamination"
   authors: "S Chen, P Pusarla, B Ray"
@@ -212,7 +212,7 @@
   paper_url: "https://arxiv.org/abs/2406.01006"
   code_url: ""
   award: ""
-  project: "llm-reasoning"
+  project: "llm-reasoning, model-training"
 
 - title: "Can LLM prompting serve as a proxy for static analysis in vulnerability detection"
   authors: "I Ceka, F Qiao, A Dey, A Valecha, G Kaiser, B Ray"
@@ -266,7 +266,7 @@
   paper_url: "https://arxiv.org/abs/2403.18746"
   code_url: ""
   award: ""
-  project: "llm-reasoning"
+  project: "llm-reasoning, model-training"
 
 - title: "Automated Code Editing with Search-Generate-Modify"
   authors: "C Liu, P Cetin, Y Patodia, B Ray, S Chakraborty, Y Ding"
@@ -302,7 +302,7 @@
   paper_url: "https://arxiv.org/abs/2306.07487"
   code_url: ""
   award: ""
-  project: "llm-reasoning, code-security"
+  project: "llm-reasoning, code-security, model-training"
 
 # ── 2023 ──
 
@@ -367,7 +367,7 @@
   paper_url: "https://arxiv.org/abs/2306.03234"
   code_url: ""
   award: "Distinguished Paper Award"
-  project: "llm-reasoning"
+  project: "llm-reasoning, model-training"
 
 - title: "A static evaluation of code completion by large language models"
   authors: "H Ding, V Kumar, Y Tian, Z Wang, R Kwiatkowski, X Li, MK Ramanathan"
@@ -405,7 +405,7 @@
   paper_url: "https://arxiv.org/abs/2206.07585"
   code_url: ""
   award: ""
-  project: "llm-reasoning"
+  project: "llm-reasoning, model-training"
 
 - title: "NeuDep: neural binary memory dependence analysis"
   authors: "K Pei, D She, M Wang, S Geng, Z Xuan, Y David, J Yang, S Jana, B Ray"
@@ -560,7 +560,7 @@
   paper_url: "https://arxiv.org/abs/2103.06333"
   code_url: ""
   award: ""
-  project: "llm-reasoning"
+  project: "llm-reasoning, model-training"
 
 - title: "CADET: Debugging and fixing misconfigurations using counterfactual reasoning"
   authors: "MS Iqbal, R Krishna, MA Javidian, B Ray, P Jamshidi"
@@ -578,7 +578,7 @@
   paper_url: "https://aclanthology.org/2022.acl-long.436.pdf"
   code_url: ""
   award: ""
-  project: "llm-reasoning"
+  project: "llm-reasoning, model-training"
 
 # ── 2020 ──
 
