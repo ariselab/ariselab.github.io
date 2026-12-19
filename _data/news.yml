@@ -1,6 +1,9 @@
 # Add news items here, newest first.
 # Fields: date, text
 
+- date: 2026-12-19
+  text: "<a href='https://arxiv.org/abs/2611.23427' target='_blank'>Stability Does Not Mirror Plasticity</a> was accepted to ICLR '27. Congrats!"
+
 - date: 2026-08-27
   text: "We will be teaching <a href='/teaching/comsw4995-f26/' target='_blank'>Advanced Software Development with AI</a> in Fall 2026!"
 
