@@ -1,18 +1,16 @@
 # Add publications here, newest first.
 # Fields: title, authors, venue, year, paper_url (optional), code_url (optional), award (optional), project (optional)
 
-# ── 2027 ──
+# ── 2026 ──
 
 - title: "Stability Does Not Mirror Plasticity: A Module-Level View of Declarative and Procedural Learning in Transformers"
   authors: "J Peng, W Zhao, B Ray, Z Yu, J Yang"
   venue: "ICLR 2027"
-  year: 2027
+  year: 2026
   paper_url: "https://arxiv.org/abs/2611.23427"
   code_url: ""
   award: ""
   project: ""
-
-# ── 2026 ──
 
 - title: "Do Coding Agents Understand Why Systems Crash—and Why They Don't?"
   authors: "C Huang, H Wang, J Zhang, A Nogikh, F Ivančić, P Maniatis, E Wu, K Kaffes, J Yang, B Ray"
