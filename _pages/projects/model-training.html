@@ -1,0 +1,62 @@
+---
+layout: modern-page
+title: "Model Training and Learning Dynamics"
+permalink: /projects/model-training/
+---
+
+<a href="{{ '/projects/' | relative_url }}" class="back-link">&larr; Back to Projects</a>
+
+<div class="project-hero">
+  <h1 class="project-hero__title">Model Training and Learning Dynamics</h1>
+  <p class="project-hero__subtitle">Designing training methods that teach models the semantics of code, and studying how models learn and forget.</p>
+</div>
+
+<div class="project-body">
+  <h2>Overview</h2>
+  <p>What a model can do depends on how it was trained and on what that training changes inside it. Our research designs pre-training and fine-tuning methods that teach language models how programs behave, and studies the learning process itself: what each part of a model picks up, and what it loses along the way.</p>
+  <p>This work spans execution-aware and contrastive pre-training for source code, training models to refine and edit code, specializing small models to a single repository, and controlled studies of plasticity and stability inside transformers.</p>
+
+  <h2>Key Directions</h2>
+  <ul>
+    <li><strong>Semantics-Aware Training</strong>: Teaching code models to reason about program behavior by training on execution traces and semantic properties, not only on source text.</li>
+    <li><strong>Pre-training Objectives for Code</strong>: Denoising, naturalizing, and contrastive objectives that build stronger representations of source code.</li>
+    <li><strong>Learning to Refine and Edit</strong>: Training models to revise their own output and to learn reusable code transformation rules.</li>
+    <li><strong>Repository-Centric Learning</strong>: Turning small models into experts on an individual codebase rather than relying on general-purpose LLMs.</li>
+    <li><strong>Learning Dynamics</strong>: Module-level analysis of how transformers acquire new skills and how well they retain what they already know.</li>
+  </ul>
+
+  <h2>Impact</h2>
+  <p>SemCoder introduced comprehensive semantics reasoning into code LLM training at NeurIPS 2024, and TRACED brought execution traces into pre-training for source code. PLBART, NatGen, DISCO, and CONCORD developed denoising, naturalizing, and contrastive pre-training objectives for program understanding and generation. SWE-Spot demonstrates that small, repository-specialized models can outperform much larger general-purpose LLMs on repository-specific tasks. Stability Does Not Mirror Plasticity, accepted to ICLR 2027, shows that the transformer modules that learn a new task most readily are not necessarily the ones that can be updated without erasing earlier knowledge.</p>
+
+  <h2>Contributors</h2>
+  <div class="project-contributors">
+    <span>Baishakhi Ray</span>
+    <span>Simin Chen</span>
+    <span>Jinjun Peng</span>
+    <span>Magnus Saebo</span>
+    <span>Tianjun Zhong</span>
+    <span>Yangruibo Ding</span>
+    <span>Kexin Pei</span>
+    <span>Saikat Chakraborty</span>
+  </div>
+
+  <h2>Selected Publications</h2>
+  <div class="project-pubs" data-collapse="7">
+    {% assign papers = site.data.publications | where_exp: "pub", "pub.project contains 'model-training'" %}
+    {% for pub in papers limit:30 %}{% if pub.year >= 2022 %}
+    {% if pub.paper_url and pub.paper_url != "" %}
+    <a href="{{ pub.paper_url }}" target="_blank" rel="noopener" class="project-pub-item project-pub-item--link">
+    {% else %}
+    <div class="project-pub-item">
+    {% endif %}
+      <h3 class="project-pub-item__title">{{ pub.title }}</h3>
+      <p class="project-pub-item__meta">{{ pub.authors }} &middot; {{ pub.venue }}</p>
+    {% if pub.paper_url and pub.paper_url != "" %}
+    </a>
+    {% else %}
+    </div>
+    {% endif %}
+    {% endif %}{% endfor %}
+  </div>
+  <a href="{{ '/publications/' | relative_url }}" class="project-pubs__more">View all publications &rarr;</a>
+</div>

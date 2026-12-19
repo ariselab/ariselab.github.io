@@ -15,6 +15,11 @@
   description: "Studying how large language models reason about code and building rigorous benchmarks to evaluate their capabilities. This includes work on semantic reasoning, self-consistency, dynamic evaluation under data contamination, and execution-aware pre-training."
   status: "active"
 
+- title: "Model Training and Learning Dynamics"
+  slug: "model-training"
+  description: "Designing training methods that teach language models the semantics of code, and studying how models learn. This includes execution-aware and contrastive pre-training, training models to refine and edit code, repository-centric learning for small specialized models, and module-level analysis of how transformers acquire new skills and retain old knowledge."
+  status: "active"
+
 - title: "Trustworthy and Robust AI Systems"
   slug: "trustworthy-ai"
   description: "Investigating the reliability and safety of AI systems used in software engineering. This covers causal deep learning for robustness, compiler-level backdoor attacks on ML models, and frameworks for building trustworthy AI-powered development tools."
