@@ -30,6 +30,15 @@
   award: ""
   project: "code-security, ai-agents"
 
+- title: "TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization"
+  authors: "A Mathai, S Iyer, A Nogikh, P Maniatis, F Ivančić, J Yang, B Ray"
+  venue: "Preprint, 2026"
+  year: 2026
+  paper_url: "https://arxiv.org/abs/2607.18161"
+  code_url: ""
+  award: ""
+  project: "ai-agents"
+
 - title: "kAgent: An execution-guided crash resolution agent for the Linux kernel"
   authors: "A Mathai, C Huang, S Ma, J Kim, H Mitchell, A Nogikh, P Maniatis"
   venue: "Deep Learning for Code (DL4C) Workshop at ICML 2026"
